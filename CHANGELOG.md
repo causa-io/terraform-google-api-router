@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## v0.5.0 (2026-12-04)
+
 Features:
 
 - Support version `8.x` of the `google` Terraform provider.
